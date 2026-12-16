@@ -1,0 +1,178 @@
+{
+  "game": "Schedule I",
+  "game_version": "0.4.7f12",
+  "branch": "Windows IL2CPP",
+  "packages": [
+    {
+      "name": "MelonLoader",
+      "version": "0.7.3",
+      "source": "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.3/MelonLoader.x64.zip",
+      "sha256": "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416",
+      "extract_all": true
+    },
+    {
+      "name": "SteamNetworkLib",
+      "version": "1.6.0",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/ifBars-SteamNetworkLib_Il2Cpp-1.6.0.zip",
+      "sha256": "cc53963b1fbe6091a84259316a12c37139751b9ce50a77425d792109eab1e3fe",
+      "files": [
+        {
+          "archive_path": "UserLibs/SteamNetworkLib-IL2Cpp.dll",
+          "install_path": "UserLibs/SteamNetworkLib-IL2Cpp.dll"
+        }
+      ]
+    },
+    {
+      "name": "S1API",
+      "version": "3.2.5",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/ifBars-S1API_Forked-3.2.5.zip",
+      "sha256": "2499269730b3ff64fdd15f15ed9c55d39081ea1574844c8a30cf78657b3aef38",
+      "files": [
+        {
+          "archive_path": "Mods/S1API.Il2Cpp.MelonLoader.dll",
+          "install_path": "Mods/S1API.Il2Cpp.MelonLoader.dll"
+        },
+        {
+          "archive_path": "Plugins/S1APILoader.MelonLoader.dll",
+          "install_path": "Plugins/S1APILoader.MelonLoader.dll"
+        }
+      ]
+    },
+    {
+      "name": "Sideload",
+      "version": "1.38.2",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-Sideload-1.38.2.zip",
+      "sha256": "1cd4cb69dfb97627d69d54b0c700f0f3b3693454da6a0760ce394685baafc2d6",
+      "files": [
+        {
+          "archive_path": "Sideload.dll",
+          "install_path": "Mods/Sideload.dll"
+        }
+      ]
+    },
+    {
+      "name": "Personnel",
+      "version": "2.9.4",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-Personnel-2.9.4.zip",
+      "sha256": "40ac061b2a5c069eed1902cddb3d77ffd45f45c2665fb046ae70b189b8929714",
+      "files": [
+        {
+          "archive_path": "Personnel.dll",
+          "install_path": "Mods/Personnel.dll"
+        }
+      ]
+    },
+    {
+      "name": "MapExpansions",
+      "version": "1.8.6",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-MapExpansions-1.8.6.zip",
+      "sha256": "f9130202d0af00916f86e23062c05071e088b0bf1a5c8beb58dae6dfbe4f30a6",
+      "files": [
+        {
+          "archive_path": "MapExpansions.dll",
+          "install_path": "Mods/MapExpansions.dll"
+        }
+      ]
+    },
+    {
+      "name": "Based",
+      "version": "1.7.1",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-Based-1.7.1.zip",
+      "sha256": "d644ad501f80d37c94c1d54429cf548a42dee0adca086bde0e275277a523839c",
+      "files": [
+        {
+          "archive_path": "Based.dll",
+          "install_path": "Mods/Based.dll"
+        }
+      ]
+    },
+    {
+      "name": "TimeNeverStops",
+      "version": "1.5.2",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DropDaDeuce-TimeNeverStops_IL2Cpp-1.5.2.zip",
+      "sha256": "b9bb61ade4c052eade68a758c826ef66ad9f4f95f700373ed6a475dcd94412f3",
+      "files": [
+        {
+          "archive_path": "TimeNeverStops_IL2Cpp.dll",
+          "install_path": "Mods/TimeNeverStops_IL2Cpp.dll"
+        }
+      ]
+    },
+    {
+      "name": "Actually Working Employees",
+      "version": "1.5.1",
+      "source": "https://thunderstore.io/package/download/DooDesch/ActuallyWorkingEmployees/1.5.1/",
+      "sha256": "9ea6b142e9738bfa2aaf2e6f87cf7537471616e316bb5639fb50bf9c7efccabc",
+      "files": [
+        {
+          "archive_path": "ActuallyWorkingEmployees.dll",
+          "install_path": "Mods/ActuallyWorkingEmployees.dll"
+        }
+      ]
+    },
+    {
+      "name": "Bigger Lobbies",
+      "version": "2.2.0",
+      "source": "https://thunderstore.io/package/download/SCHEDULE1/BiggerLobbies/2.2.0/",
+      "sha256": "75dcb7afb9a89bccd9e5af4c8111fa386924df52d92a80e1fc4539e7e0c9bd12",
+      "files": [
+        {
+          "archive_path": "mods/BiggerLobbies_Il2cpp.dll",
+          "install_path": "Mods/BiggerLobbies_Il2cpp.dll"
+        }
+      ]
+    },
+    {
+      "name": "ModSettings",
+      "version": "0.2.0",
+      "source": "https://thunderstore.io/package/download/holyfurries/ModSettings/0.2.0/",
+      "sha256": "febc3e9e64a99aff7e4677191e53ac7527af20fd890a69e4af3e415953c0da3a",
+      "files": [
+        {
+          "archive_path": "Mods/ModSettings.dll",
+          "install_path": "Mods/ModSettings.dll"
+        }
+      ]
+    },
+    {
+      "name": "Coordinated Police",
+      "version": "0.9.0",
+      "source": "https://thunderstore.io/package/download/holyfurries/CoordinatedPolice/0.9.0/",
+      "sha256": "07ccd2a54ee1e5f8d2485585481e5b6bf01097ce656f2c043a1ff1d6d45134c2",
+      "files": [
+        {
+          "archive_path": "Mods/CoordinatedPolice.dll",
+          "install_path": "Mods/CoordinatedPolice.dll"
+        }
+      ]
+    },
+    {
+      "name": "Backpacks",
+      "version": "1.0.11",
+      "source": "https://thunderstore.io/package/download/WoodStudios/Backpacks/1.0.11/",
+      "sha256": "ddf2f52b2893487a1d6aa67130c7d965f457d2d361e2e53874d9ecc344058eb1",
+      "files": [
+        {
+          "archive_path": "Mods/WoodStudios.Look.dll",
+          "install_path": "Mods/WoodStudios.Look.dll"
+        },
+        {
+          "archive_path": "Mods/WoodStudios.Backpacks.dll",
+          "install_path": "Mods/WoodStudios.Backpacks.dll"
+        }
+      ]
+    },
+    {
+      "name": "Endgame Arsenal",
+      "version": "1.0.5",
+      "source": "https://thunderstore.io/package/download/nachorn/Endgame_Arsenal/1.0.5/",
+      "sha256": "3b41a4ccea48f13bb16c29158967588142625ebb0aad420d1810b89e554f49ea",
+      "files": [
+        {
+          "archive_path": "ScheduleIEndgameArsenal.dll",
+          "install_path": "Mods/ScheduleIEndgameArsenal.dll"
+        }
+      ]
+    }
+  ]
+}
