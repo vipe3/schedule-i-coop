@@ -124,6 +124,7 @@
       "source": "https://www.nexusmods.com/schedule1/mods/1637",
       "zip_sha256": "a180b4a0a8c0e70c8aa9dfb59ee97ba84c787738bb34acce66ca985bfd051b38",
       "check_files": {
+        "Mods/DPicon.png": "728025d8994e16ce80c941d398a5d1d4f83d9ab329e4463adc37ad0d5a148d68",
         "Mods/DealerPlus.dll": "66e8801c2e56239b864e7684995bf3afb3ad2a26d07eabc6d13266d66e3a71a4"
       }
     },
@@ -224,7 +225,7 @@
       "source": "https://thunderstore.io/package/download/holyfurries/CoordinatedPolice/0.9.0/",
       "zip_sha256": "07ccd2a54ee1e5f8d2485585481e5b6bf01097ce656f2c043a1ff1d6d45134c2",
       "check_files": {
-        "Mods/CoordinatedPolice.dll": "56d2556b4d50fd8bb5e68d9e984ce96731b3bb3d9ba2286d9fc2ac0bcd56819f"
+        "Mods/CoordinatedPolice.dll": "9dfda36db8b2b3cae6158e7d0560978efd430081181e226955d2cbeedc7d0732"
       }
     }
   ],
