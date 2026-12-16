@@ -13,17 +13,52 @@ The [pinned manifest](night-shift.json) lists the packages, publisher download s
 
 Keep TML Heat, Loose Ends, Raid Doorway, BreachFloor, K9 Patrol, Phone Scroll, eMployee, Auto Packager and Nightlife - Afterglow disabled for this pack. The stock Coordinated Police DLL disables itself during play on 0.4.7f12. The root pack pins a locally patched DLL for the next launch. Backup waves and guest sync still need testing.
 
-## Install
+## Install the root pack
 
-1. Find Schedule I through Steam's installed files page, verify its version and backend, then close the game. Back up saves and any existing mod configuration. Keep the existing mod profile available for rollback.
-2. Download only the pinned versions. For MelonLoader use the official v0.7.3 x64 archive. The Nexus URLs are mod pages. Use the pinned archive from the Files tab or an existing local copy. DealerPlus 2.3.4 uses the main 0.4.7 file. Report any missing exact downloads and continue with the verified files you can obtain.
-3. For Coordinated Police, verify the pinned stock archive, extract its DLL, then run the included Patch-CoordinatedPolice.ps1 with -GameDirectory pointing to the active game with MelonLoader 0.7.3, -StockDll pointing to the extracted DLL and -OutputDll pointing to a new staging file. Deploy the verified output as Mods/CoordinatedPolice.dll. The patch skips the cosmetic cone hat update that calls a missing game method.
-4. Verify archive hashes and installed file hashes against the manifest. Import through Vortex if it already manages the game. For a manual setup, preserve archive `Mods`, `Plugins` and `UserLibs` paths. Put loose mod DLLs and their accompanying assets in `Mods`. Skip any Mono variants. Backpacks 1.0.13 is the Nexus archive version and its assembly may report 1.0.8. The pinned hash identifies the file.
-5. Apply the Time Never Stops settings below, then launch to the main menu. Check `MelonLoader/Latest.log` for the expected versions, load errors and duplicate mods. Coordinated Police requires ModSettings and uses host settings. Check actual backup waves and joining on a spare save before testing either on the main save.
+[Download setup ZIP](https://github.com/vipe3/schedule-i-coop/archive/refs/heads/main.zip) and extract it. Open PowerShell in the folder containing this README. Use the root scripts throughout. The `no-nexus` folder targets a different lobby. The setup ZIP contains instructions, checksums and tools. The complete game-ready ZIP is built locally because some authors restrict redistribution.
 
-### Downloads that may need Nexus access
+1. In Steam, open Schedule I > Properties > Installed Files > Browse. Copy that folder path. Check the game version above and confirm the default IL2CPP build with `GameAssembly.dll`. Stop on a different build and check with the host.
+2. Close the game and wait for Steam sync. Back up `%USERPROFILE%\AppData\LocalLow\TVGS\Schedule I\Saves`, the game's UserData and any existing loader and mod files outside the game folder. Save your current Vortex profile if applicable.
+3. If you already have a complete game-ready ZIP matching this manifest, skip to **Verify and install**. Otherwise follow the build steps. Keep the game closed until installation and verification finish.
 
-The public repo and the GitHub and Thunderstore sources can be used without a Nexus account. Wages App, DealerPlus, Backpacks, WeaponsPlus, Player Nameplates, MessagesPlus and MiniMapPlus have Nexus sources in the current manifest. If access is required, use the correct archive you already have or flag it for manual download. The repo contains the manifest and instructions.
+### Build a complete ZIP
+
+Put these seven original ZIP files in a new folder named `NightShiftSources` in Downloads. An existing download cache also works. If you have a bundle containing seven ZIPs, extract only its outer layer. Filenames can vary. The script recognises each archive by SHA-256. Fresh Nexus downloads may require signing in.
+
+| Files page | Required version |
+| --- | --- |
+| [Wages App](https://www.nexusmods.com/schedule1/mods/305?tab=files) | 2.8.6 |
+| [DealerPlus](https://www.nexusmods.com/schedule1/mods/1637?tab=files) | 2.3.4 main file for 0.4.7 |
+| [Backpacks](https://www.nexusmods.com/schedule1/mods/3195?tab=files) | 1.0.13 |
+| [WeaponsPlus](https://www.nexusmods.com/schedule1/mods/3292?tab=files) | 1.2.1 |
+| [Player Nameplates](https://www.nexusmods.com/schedule1/mods/3403?tab=files) | 1.0.0 |
+| [MessagesPlus](https://www.nexusmods.com/schedule1/mods/3160?tab=files) | 1.0.1 |
+| [MiniMapPlus](https://www.nexusmods.com/schedule1/mods/3168?tab=files) | 1.1.5 |
+
+Review the scripts before running them. Use a fresh output name for each build.
+
+```powershell
+$downloads = Join-Path $HOME Downloads
+$pack = Join-Path $downloads 'Night-Shift-0.4.7f12.zip'
+.\Build-Pack.ps1 -ArchiveDirectory "$downloads\NightShiftSources" -OutputZip $pack
+```
+
+The builder fetches up to 12 remaining archives from publisher links, checks archive hashes, stages the IL2CPP files and patches Coordinated Police to skip a broken cosmetic update. It verifies the result before creating the ZIP. It leaves the cache and staging folder outside your game. If a file is missing or mismatched, get the exact release and retry. Never substitute a newer version to clear an error.
+
+### Verify and install
+
+Extract the complete ZIP into an empty staging folder. Set the paths below to the extracted folder and the Steam folder you found earlier.
+
+```powershell
+$stage = "$HOME\Downloads\Night-Shift-0.4.7f12"
+$game = 'C:\Program Files (x86)\Steam\steamapps\common\Schedule I'
+.\Verify-Pack.ps1 -GameDirectory $stage
+```
+
+- Require **22 pinned files match**. The check covers required files only. Inspect extra DLLs separately and use a clean profile. A folder containing seven ZIPs is still source material.
+- For manual installs, copy the contents of the verified staging folder directly beside `Schedule I.exe`. You should see `version.dll`, `MelonLoader`, `Mods`, `Plugins` and `UserLibs` there. Avoid an extra nested folder.
+- If Vortex manages this game, switch to a clean profile and disable old deployments first. Check where Vortex deploys each file. If it cannot preserve the root layout, keep deployment off and use the manual method. Avoid mixing two active installs.
+- Run `.\Verify-Pack.ps1 -GameDirectory $game` and require all 22 matches again. Apply the settings below. If the config is absent, launch to the menu once to generate it, quit, then merge the settings.
 
 ### Daily summary at 7 AM
 
@@ -37,6 +72,12 @@ EnableSilentSleep = true
 TimeMultiplierOnlyMode = false
 ```
 
-## Paste into your agent
+## Check the lobby
 
-> Set up my Windows Steam copy of Schedule I for Lucas's current co-op lobby using https://github.com/vipe3/schedule-i-coop. Fetch main and use the ROOT night-shift.json. The no-nexus subfolder is a different lobby edition. Verify 0.4.7f12 IL2CPP and find my active Steam install and mod-manager profile. If I am playing, stage downloads now and wait for me to quit before deployment. Preserve my saves and back up files you replace. Check every baseline file against its SHA-256. Use the pinned publisher archives or exact matching local downloads. Apply the documented police patch and Time Never Stops settings. List any manual downloads with their links and required versions. Keep partial installs marked incomplete. After launch, verify the DLLs loaded in a fresh MelonLoader/Latest.log, especially Weapons Plus 1.2.1 (HylandArmory.dll) and BOTH Wood Studios DLLs. Check the log again after joining Lucas for missing-mod warnings, weapon-part sync warnings and police runtime errors. Report what passed, failed or still needs a lobby test.
+1. Launch through Steam. Check the timestamp of `MelonLoader/Latest.log` and look for load failures, duplicate mods or missing dependencies. Confirm WeaponsPlus 1.2.1 (`HylandArmory.dll`), `WoodStudios.Backpacks.dll` and `WoodStudios.Backpacks.Look.dll`. Backpacks can display 1.0.8 internally for archive 1.0.13. Use the file checksums.
+2. Join the host on a spare save. Test opening a backpack, storing a cheap item and reconnecting. Check both screens for version warnings. Check the host log for Coordinated Police errors during a response. A file check alone cannot confirm gameplay.
+3. If anything differs, quit, check the active Steam path and profile, rerun verification on both PCs and compare the same Git revision. For rollback, close the game, restore the previous profile and backed-up files, and load the untouched save. Keep new test saves separate.
+
+## Paste into Codex
+
+> Set up Schedule I from https://github.com/vipe3/schedule-i-coop using the ROOT README and night-shift.json only. Record the commit. Verify Steam 0.4.7f12 IL2CPP. Find my complete ZIP or cached originals, use Build-Pack.ps1 if needed and list exact missing links. Never substitute versions or switch to no-nexus. Wait for game exit, back up saves and mods, verify staging, deploy to the active profile and merge the documented settings. Require 22/22 hashes in the game folder and flag extra mods. Check a fresh launch log for WeaponsPlus, both Backpacks DLLs and police errors. Report any pending co-op tests separately.
