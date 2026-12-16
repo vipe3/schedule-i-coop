@@ -1,0 +1,252 @@
+{
+  "game": "Schedule I",
+  "steam_app": 3164500,
+  "steam_build": 25796331,
+  "game_version": "0.4.7f12",
+  "branch": "Windows IL2CPP",
+  "packages": [
+    {
+      "name": "MelonLoader",
+      "version": "0.7.3",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3",
+      "zip_sha256": "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416",
+      "check_files": {
+        "MelonLoader/net6/MelonLoader.dll": "bdd43dc0f3893c208c95389b863ab61c967ae14204da0dd8051647e754c8709b"
+      }
+    },
+    {
+      "name": "SteamNetworkLib",
+      "version": "1.6.0",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/ifBars-SteamNetworkLib_Il2Cpp-1.6.0.zip",
+      "zip_sha256": "cc53963b1fbe6091a84259316a12c37139751b9ce50a77425d792109eab1e3fe",
+      "check_files": {
+        "UserLibs/SteamNetworkLib-IL2Cpp.dll": "48a9ae0e0590efd71529d9ce4530678c803ffb1eb9f3923a56747d0673951bdb"
+      }
+    },
+    {
+      "name": "S1API",
+      "version": "3.2.5",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/ifBars-S1API_Forked-3.2.5.zip",
+      "zip_sha256": "2499269730b3ff64fdd15f15ed9c55d39081ea1574844c8a30cf78657b3aef38",
+      "check_files": {
+        "Mods/S1API.Il2Cpp.MelonLoader.dll": "009d62c5cf88345a35ec9101042e5f8bfe49f7cc999a3f2fecce5bc138e6a599",
+        "Plugins/S1APILoader.MelonLoader.dll": "45a02041b81e5076c6f60c173e86ffec1f63e78deb8ba83593d0743a6283b1ce"
+      }
+    },
+    {
+      "name": "Sideload",
+      "version": "1.38.2",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-Sideload-1.38.2.zip",
+      "zip_sha256": "1cd4cb69dfb97627d69d54b0c700f0f3b3693454da6a0760ce394685baafc2d6",
+      "check_files": {
+        "Mods/Sideload.dll": "1740e2212c55545044a63ed8a2a7449c631125832b1bd4a6ce288dd67e0194be"
+      }
+    },
+    {
+      "name": "Personnel",
+      "version": "2.9.4",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-Personnel-2.9.4.zip",
+      "zip_sha256": "40ac061b2a5c069eed1902cddb3d77ffd45f45c2665fb046ae70b189b8929714",
+      "check_files": {
+        "Mods/Personnel.dll": "f7ec15613d3ae6545ef863f4a1b91fc7c426e3797aefc9d90a5adc966f302da8"
+      }
+    },
+    {
+      "name": "MapExpansions",
+      "version": "1.8.6",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-MapExpansions-1.8.6.zip",
+      "zip_sha256": "f9130202d0af00916f86e23062c05071e088b0bf1a5c8beb58dae6dfbe4f30a6",
+      "check_files": {
+        "Mods/MapExpansions.dll": "6a0ca43d0310e78f2e1ce9e5280edb55c37953c88c2a7c997e50e1267080a6f7"
+      }
+    },
+    {
+      "name": "Based",
+      "version": "1.7.1",
+      "stage": "baseline",
+      "group": "World",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DooDesch-Based-1.7.1.zip",
+      "zip_sha256": "d644ad501f80d37c94c1d54429cf548a42dee0adca086bde0e275277a523839c",
+      "check_files": {
+        "Mods/Based.dll": "ba66fa6d9e84fddb8562f9f2789ee26e2bc895cb8423667eeee0a2db8ce6f8f0"
+      }
+    },
+    {
+      "name": "TimeNeverStops",
+      "version": "1.5.2",
+      "stage": "baseline",
+      "group": "World",
+      "source": "https://gcdn.thunderstore.io/live/repository/packages/DropDaDeuce-TimeNeverStops_IL2Cpp-1.5.2.zip",
+      "zip_sha256": "b9bb61ade4c052eade68a758c826ef66ad9f4f95f700373ed6a475dcd94412f3",
+      "check_files": {
+        "Mods/TimeNeverStops_IL2Cpp.dll": "79b20be6fd6ada50fd3250fbacc502e3bf91dcf02c94b5e6a952d2f3a56b422e"
+      }
+    },
+    {
+      "name": "Actually Working Employees",
+      "version": "1.5.1",
+      "stage": "baseline",
+      "group": "Staff",
+      "source": "https://thunderstore.io/package/download/DooDesch/ActuallyWorkingEmployees/1.5.1/",
+      "zip_sha256": "9ea6b142e9738bfa2aaf2e6f87cf7537471616e316bb5639fb50bf9c7efccabc",
+      "check_files": {
+        "Mods/ActuallyWorkingEmployees.dll": "308acb3189dcaf50c8a3604ea86e8e3efc99f6edc6541982c26cf6dff3c2882f"
+      }
+    },
+    {
+      "name": "Wages App",
+      "version": "2.8.6",
+      "stage": "baseline",
+      "group": "Staff",
+      "source": "https://www.nexusmods.com/schedule1/mods/305",
+      "zip_sha256": "7fc4f964f762d84ab43cae42e60a7ba0c53239bf14f75e11ca9dda51f284ac87",
+      "check_files": {
+        "Mods/WagesManager.dll": "afaaaa4ff52b568d11a82523e5e6d270eabad8bfe9f018d77021a61982039113"
+      }
+    },
+    {
+      "name": "DealerPlus",
+      "version": "2.3.4",
+      "stage": "baseline",
+      "group": "Staff",
+      "source": "https://www.nexusmods.com/schedule1/mods/1637",
+      "zip_sha256": "a180b4a0a8c0e70c8aa9dfb59ee97ba84c787738bb34acce66ca985bfd051b38",
+      "check_files": {
+        "Mods/DealerPlus.dll": "66e8801c2e56239b864e7684995bf3afb3ad2a26d07eabc6d13266d66e3a71a4"
+      }
+    },
+    {
+      "name": "Backpacks",
+      "version": "1.0.13",
+      "stage": "baseline",
+      "group": "World",
+      "source": "https://www.nexusmods.com/schedule1/mods/3195",
+      "zip_sha256": "a220080093dc9854a2ed83bd738bd21be7a0e9b7326629461f3274690435500d",
+      "check_files": {
+        "Mods/WoodStudios.Backpacks.Look.dll": "67eb323691f9f2f00abf72c27487fae4905349996a213b9248b6fdbded6682af",
+        "Mods/WoodStudios.Backpacks.dll": "5f56776e99dd3825a0d2bf324b160fa66dcb66e4de4514842bee65b9ab7e00fe"
+      }
+    },
+    {
+      "name": "WeaponsPlus",
+      "version": "1.2.1",
+      "stage": "baseline",
+      "group": "World",
+      "source": "https://www.nexusmods.com/schedule1/mods/3292",
+      "zip_sha256": "270d640f0e7dcb2deeb687dba4f819408e6132d267789c170a610d9a18867a66",
+      "check_files": {
+        "Mods/HylandArmory.dll": "ca56221b05458d734b8d18d00df28d7ea5a33ceed778fe20e30ead62e77d54ae"
+      }
+    },
+    {
+      "name": "Bigger Lobbies",
+      "version": "2.2.0",
+      "stage": "baseline",
+      "group": "Co-op",
+      "source": "https://thunderstore.io/package/download/SCHEDULE1/BiggerLobbies/2.2.0/",
+      "zip_sha256": "75dcb7afb9a89bccd9e5af4c8111fa386924df52d92a80e1fc4539e7e0c9bd12",
+      "check_files": {
+        "Mods/BiggerLobbies_Il2cpp.dll": "825fef643c7de0ab05d62ea7139d0bcac58b2eb8f452c65d83f1d120bb02e36e"
+      }
+    },
+    {
+      "name": "Player Nameplates",
+      "version": "1.0.0",
+      "stage": "baseline",
+      "group": "Co-op",
+      "source": "https://www.nexusmods.com/schedule1/mods/3403",
+      "zip_sha256": "3b02e76f091602fcc61558f1e2f4db74471956449be0f52f1e65a8d7c4703d82",
+      "check_files": {
+        "Mods/PlayerNameplates.dll": "b6d3b83a1df54dec317c313033078955eb5df102021fd3ee993e3632f6571a2d"
+      }
+    },
+    {
+      "name": "MessagesPlus",
+      "version": "1.0.1",
+      "stage": "baseline",
+      "group": "Phone",
+      "source": "https://www.nexusmods.com/schedule1/mods/3160",
+      "zip_sha256": "c98b10868738f1433afa9a767a3302662786b24db16b0c69b46989f2d52d90e1",
+      "check_files": {
+        "Mods/MessagesPlus.dll": "653f3a2a158711e96e8e6112b708d685c4c3e57465e1b3b1e8f4511574603d82"
+      }
+    },
+    {
+      "name": "MiniMapPlus",
+      "version": "1.1.5",
+      "stage": "baseline",
+      "group": "Phone",
+      "source": "https://www.nexusmods.com/schedule1/mods/3168",
+      "zip_sha256": "411cf6a1f38c61ab377adcd115a76c18b8bb72bbee7921a2de13543913618107",
+      "check_files": {
+        "Mods/MiniMapPlus.dll": "dbc1cb0c222760c7de3133efa33297d13db4c4bf3be2ef3b6aa66b72c9d2a281"
+      }
+    },
+    {
+      "name": "Phone Scroll",
+      "version": "1.4.1",
+      "stage": "retest",
+      "group": "Phone",
+      "source": "https://www.nexusmods.com/schedule1/mods/1638",
+      "zip_sha256": "afa61001e5f928566b569b48376cad1e8c98da845e15e13d9e9f7751724eec5c",
+      "check_files": {
+        "Mods/PhoneScroll.dll": "d03415a362086253cc0ffaf36ab48f866cb7d4368c1216155bce660043d6adbc"
+      }
+    },
+    {
+      "name": "ModSettings",
+      "version": "0.2.0",
+      "stage": "baseline",
+      "group": "Runtime",
+      "source": "https://thunderstore.io/package/download/holyfurries/ModSettings/0.2.0/",
+      "zip_sha256": "febc3e9e64a99aff7e4677191e53ac7527af20fd890a69e4af3e415953c0da3a",
+      "check_files": {
+        "Mods/ModSettings.dll": "3f1156448ca7f528c2f4e33f2968960e30b0fa71a7ed18dd031a91f1817408f8"
+      }
+    },
+    {
+      "name": "Coordinated Police",
+      "version": "0.9.0",
+      "stage": "baseline",
+      "group": "World",
+      "source": "https://thunderstore.io/package/download/holyfurries/CoordinatedPolice/0.9.0/",
+      "zip_sha256": "07ccd2a54ee1e5f8d2485585481e5b6bf01097ce656f2c043a1ff1d6d45134c2",
+      "check_files": {
+        "Mods/CoordinatedPolice.dll": "56d2556b4d50fd8bb5e68d9e984ce96731b3bb3d9ba2286d9fc2ac0bcd56819f"
+      }
+    }
+  ],
+  "disabled": [
+    "Auto Packager",
+    "K9 Patrol",
+    "eMployee",
+    "Nightlife - Afterglow",
+    "TML Heat",
+    "Loose Ends",
+    "Raid Doorway",
+    "BreachFloor",
+    "Phone Scroll"
+  ],
+  "settings": {
+    "UserData/DropDaDeuce-TimeNeverStops/TimeNeverStops.cfg": {
+      "TimeNeverStops": {
+        "EnableDailySummaryApp": false,
+        "EnableDailySummaryAwake": true,
+        "EnableSilentSleep": true,
+        "TimeMultiplierOnlyMode": false
+      }
+    }
+  }
+}
